@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18A0FF"/><stop offset="0.55" stop-color="#0A7CFF"/><stop offset="1" stop-color="#0047C7"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E9F4FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.28" cy="0.2" r="0.8">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="26" stdDeviation="30" flood-color="#002766" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="1024" height="1024" rx="224" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1024" height="1024" rx="224" fill="url(#glow)"/>
+  <circle cx="512" cy="512" r="392" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="3"/>
+  <g transform="translate(512 512) scale(1.0) translate(-512 -512)" filter="url(#sh)">
+    <path d="M512 158 C 381 158 278 262 278 393 C 278 552 414 700 494 826 C 503 840 521 840 530 826 C 610 700 746 552 746 393 C 746 262 643 158 512 158 Z" fill="url(#pin)"/>
+    <circle cx="512" cy="396" r="132" fill="url(#bg)"/>
+    <circle cx="512" cy="396" r="132" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="8"/>
+    <path d="M445 462 L512 330 L579 462 M469 420 L555 420" fill="none" stroke="#FFFFFF" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
